@@ -1,0 +1,6 @@
+name = input("what is your name?")
+print(f"Hello {name} and welcome to CT8")
+sport = input("what is your favorite sport?")
+print(f"{sport} is pretty fun to play. What is your favorite food?")
+food = input()
+print(f"I also really like {food}")
